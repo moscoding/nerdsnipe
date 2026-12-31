@@ -1,5 +1,3 @@
-<img src="./art/nerdsnipe.svg" align="right" width="220" alt="Бекас разглядывает код">
-
 # Nerdsnipe
 
 Бесплатный скил [Moscow Coding School](https://moscoding.ru/nerdsnipe) для Codex и Claude Code. Пока агент работает над вашей задачей, он объясняет, как устроен проект и почему выбрал это решение. По ходу дела вы узнаёте технические термины, которые пригодятся в следующем запросе.
